@@ -56,3 +56,4 @@ root [0] .x macros/FADC_plot.C
 
 The speed is _much_ slower than just going through the file (at 1.9kHz), since the double loop and the histogramming takes a lot of time.  The plot you get will have about 1.8E+08 entries.
 
+![Put of FADC pulses](https://github.com/JeffersonLab/EvioTool/blob/master/macros/FADC_plot.png)
