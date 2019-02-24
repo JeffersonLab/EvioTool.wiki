@@ -7,6 +7,7 @@ In this case, since you _know_ what it is you want to read from the EVIO file, y
 Here is an example that reads HPS data for the ECAL FADC mode1 pulses and makes a cumulative 2-D histogram.
 To run this, make sure that the libEvioTool.so (or .dylib on a Mac) is in your LD_LIBRARY_PATH so ROOT can find it.
 
+The code below also here: [macros/FADC_plot.C](https://github.com/JeffersonLab/EvioTool/blob/master/macros/FADC_plot.C)
 ```
 R__LOAD_LIBRARY(libHPSEvioReader); // ROOT6 way to load a library.
 
